@@ -1,19 +1,15 @@
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=1800&amp;pause=400&amp;color=E6EDF3&amp;multiline=true&amp;repeat=false&amp;width=680&amp;height=145&amp;lines=Hi%2C+I%27m+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=1800&amp;pause=400&amp;color=1F2328&amp;multiline=true&amp;repeat=false&amp;width=680&amp;height=145&amp;lines=Hi%2C+I%27m+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=1800&amp;pause=400&amp;color=E6EDF3&amp;multiline=true&amp;repeat=false&amp;width=680&amp;height=145&amp;lines=Hi%2C+I%27m+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" alt="Introduction typing animation" />
-  </picture>
-</p>
-
 ### About Me
 
-I'm a Computer Science Engineering student at BUAP and the founder of **TECSM**, based in Puebla, Mexico. I build software that addresses real-world problems, with a focus on web development, desktop applications and computer vision.
+<p align="justify">
+  I'm a Computer Science Engineering student at BUAP and the founder of <strong>TECSM</strong>, based in Puebla, Mexico. I build software that addresses real-world problems, with a focus on web development, desktop applications and computer vision.
+</p>
 
-My work combines software engineering, practical experimentation and user-centered design. I'm currently developing **PyVision**, an ergonomic posture monitoring and productivity application, alongside custom software solutions at TECSM.
+<p align="justify">
+  My work combines software engineering, practical experimentation and user-centered design. I'm currently developing <a href="https://github.com/DiegoEustaquio12/PyVision-H-bitos-Posturales"><strong>PyVision</strong></a>, an ergonomic posture monitoring and productivity application, alongside custom software solutions at TECSM.
+</p>
 
 **Achievements**
-- First Place at FEPRO 2026 — PyVision
+- First Place at FEPRO 2026 — [PyVision](https://github.com/DiegoEustaquio12/PyVision-H-bitos-Posturales)
 - Infomatrix 2027 Ibero-American Finalist
 
 ---
@@ -30,14 +26,14 @@ My work combines software engineering, practical experimentation and user-center
 
 ---
 
-### Selected Projects
+### Hacks
 
-| Project | Summary | Tech |
+| Hackathon | Project | Description |
 | :--- | :--- | :--- |
-| [**PyVision**](https://github.com/DiegoEustaquio12/PyVision-H-bitos-Posturales) | Real-time posture correction & Pomodoro desktop app. **1st place at FEPRO 2026**. | `Python` `OpenCV` |
-| [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | Built and submitted for the pey.build hackathon. | `Web` |
-| [**Algebra**](https://github.com/jorgesm03047-code) | Linear algebra & real-time optical flow vector field visualization presented at BUAP CU2. | `Python` `OpenCV` |
+| Puebla Government Hackathon | [**AgroClimb**](https://github.com/DiegoEustaquio12/AGRO-CLIMB-Sistema-Gestion-Agricola) | Agricultural management system. |
+| Talavera Valley Hack — Tecnológico de Monterrey | [**Knectan**](https://github.com/DiegoEustaquio12/Hackathon-TVHACK2026-PROJECT) | Platform connecting merchants and suppliers, with WhatsApp-based workflows. |
+| Hackathon Mexico — SpaceX & Mexico City Government | [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | WhatsApp payments with CoDi and real-time payment confirmation. |
 
 ---
 
-Open to collaboration on meaningful software projects, computer vision and innovative web applications. Feel free to explore my projects.
+<p align="justify">Open to collaboration on meaningful software projects, computer vision and innovative web applications.</p>
