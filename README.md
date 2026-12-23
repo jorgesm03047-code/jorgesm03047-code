@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=E6EDF3&vCenter=true&width=680&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=1F2328&vCenter=true&width=680&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=E6EDF3&vCenter=true&width=680&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" alt="Typing SVG" />
+  </picture>
+</p>
 
-<!--
-**jorgesm03047-code/jorgesm03047-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[GitHub](https://github.com/jorgesm03047-code) · [LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · [Email](mailto:sm202533214@alm.buap.mx)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```ts
+const jorge = {
+  location: "Puebla, Mexico",
+  education: "B.S. in Computer Science Engineering @ BUAP",
+  founder: "TECSM",
+  highlights: [
+    "1st Place @ FEPRO 2026 (PyVision)",
+    "Infomatrix 2027 Ibero-American Finalist",
+  ],
+  currentlyBuilding: [
+    "PyVision — ergonomic posture & Pomodoro desktop app",
+    "Custom web & software solutions at TECSM",
+  ],
+};
