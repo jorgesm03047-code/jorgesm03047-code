@@ -39,3 +39,7 @@
 ---
 
 <p align="justify">Open to collaboration on meaningful software projects, computer vision and innovative web applications.</p>
+
+### Contact
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sm202533214@alm.buap.mx)
