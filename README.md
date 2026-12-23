@@ -40,14 +40,4 @@ My work combines software engineering, practical experimentation and user-center
 
 ---
 
-### Contribution Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/main/assets/contributions-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/main/assets/contributions-light.svg" />
-  <img alt="Annual contribution calendar with total and animated green squares" src="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/main/assets/contributions-light.svg" />
-</picture>
-
----
-
 Open to collaboration on meaningful software projects, computer vision and innovative web applications. Feel free to explore my projects.
