@@ -43,14 +43,10 @@ My work combines software engineering, practical experimentation and user-center
 ### Contribution Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jorgesm03047-code&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;hide_title=false" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jorgesm03047-code&amp;theme=github-light&amp;hide_border=true&amp;area=true&amp;hide_title=false" />
-  <img alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=jorgesm03047-code&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;hide_title=false" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/main/assets/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/main/assets/contributions-light.svg" />
+  <img alt="Annual contribution calendar with total and animated green squares" src="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/main/assets/contributions-light.svg" />
 </picture>
-
-![GitHub contribution statistics](https://github-readme-stats.vercel.app/api?username=jorgesm03047-code&show_icons=true&hide_border=true&include_all_commits=false&theme=transparent)
-
-[View full contribution calendar and annual total](https://github.com/jorgesm03047-code#year-list)
 
 ---
 
