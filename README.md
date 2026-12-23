@@ -6,10 +6,6 @@
   </picture>
 </p>
 
-[GitHub](https://github.com/jorgesm03047-code) · [Email](mailto:sm202533214@alm.buap.mx)
-
----
-
 ### About Me
 
 I'm a Computer Science Engineering student at BUAP and the founder of **TECSM**, based in Puebla, Mexico. I build software that addresses real-world problems, with a focus on web development, desktop applications and computer vision.
@@ -54,4 +50,4 @@ My work combines software engineering, practical experimentation and user-center
 
 ---
 
-Open to collaboration on meaningful software projects, computer vision and innovative web applications. [Let's connect.](mailto:sm202533214@alm.buap.mx)
+Open to collaboration on meaningful software projects, computer vision and innovative web applications. Feel free to explore my projects.
