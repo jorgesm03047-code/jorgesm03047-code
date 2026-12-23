@@ -1,12 +1,12 @@
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1800&pause=400&color=E6EDF3&multiline=true&repeat=false&width=680&height=145&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1800&pause=400&color=E6EDF3&multiline=true&repeat=false&width=680&height=145&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software)" />
-    <source media="(prefers-color-scheme: light)" srcset="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1800&pause=400&color=1F2328&multiline=true&repeat=false&width=680&height=145&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1800&pause=400&color=1F2328&multiline=true&repeat=false&width=680&height=145&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software)" />
-    <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1800&pause=400&color=E6EDF3&multiline=true&repeat=false&width=680&height=145&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1800&pause=400&color=E6EDF3&multiline=true&repeat=false&width=680&height=145&lines=Hi%2C+I'm+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software)" alt="Typing SVG" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=1800&amp;pause=400&amp;color=E6EDF3&amp;multiline=true&amp;repeat=false&amp;width=680&amp;height=145&amp;lines=Hi%2C+I%27m+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=1800&amp;pause=400&amp;color=1F2328&amp;multiline=true&amp;repeat=false&amp;width=680&amp;height=145&amp;lines=Hi%2C+I%27m+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=1800&amp;pause=400&amp;color=E6EDF3&amp;multiline=true&amp;repeat=false&amp;width=680&amp;height=145&amp;lines=Hi%2C+I%27m+Jorge+David+Santos+M%C3%A1rquez;Computer+Science+Engineering+Student+%40+BUAP;Founder+of+TECSM;1st+Place+%40+FEPRO+2026;Building+web%2C+desktop+%26+computer+vision+software" alt="Introduction typing animation" />
   </picture>
 </p>
 
-[GitHub](https://github.com/jorgesm03047-code) · [LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · [Email](mailto:sm202533214@alm.buap.mx)
+[GitHub](https://github.com/jorgesm03047-code) · [Email](mailto:sm202533214@alm.buap.mx)
 
 ---
 
@@ -35,9 +35,9 @@ const jorge = {
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&theme=dark](https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&theme=dark)" />
-    <source media="(prefers-color-scheme: light)" srcset="[https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&theme=light](https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&theme=light)" />
-    <img src="[https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&theme=dark](https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&theme=dark)" alt="Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=rust,py,ts,js,java,html,css,matlab,latex&amp;theme=dark" alt="Programming languages" />
   </picture>
 </p>
 
@@ -46,9 +46,9 @@ const jorge = {
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&theme=dark](https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&theme=dark)" />
-    <source media="(prefers-color-scheme: light)" srcset="[https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&theme=light](https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&theme=light)" />
-    <img src="[https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&theme=dark](https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&theme=dark)" alt="Technologies and Tools" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,flask,supabase,postgres,mysql,cloudflare,opencv,figma,git,github&amp;theme=dark" alt="Technologies and tools" />
   </picture>
 </p>
 
