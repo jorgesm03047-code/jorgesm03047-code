@@ -1,3 +1,5 @@
+### About Me
+
 <p align="justify">
   Computer Science Engineering student at BUAP and founder of <strong>TECSM</strong>, based in Puebla, Mexico. I enjoy turning ideas into functional software, from web platforms and desktop applications to computer vision projects.
 </p>
