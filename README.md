@@ -1,11 +1,9 @@
-### About Me
-
 <p align="justify">
-  I'm a Computer Science Engineering student at BUAP and the founder of <strong>TECSM</strong>, based in Puebla, Mexico. I build software that addresses real-world problems, with a focus on web development, desktop applications and computer vision.
+  Computer Science Engineering student at BUAP and founder of <strong>TECSM</strong>, based in Puebla, Mexico. I enjoy turning ideas into functional software, from web platforms and desktop applications to computer vision projects.
 </p>
 
 <p align="justify">
-  My work combines software engineering, practical experimentation and user-centered design. I'm currently developing <a href="https://github.com/DiegoEustaquio12/PyVision-H-bitos-Posturales"><strong>PyVision</strong></a>, an ergonomic posture monitoring and productivity application, alongside custom software solutions at TECSM.
+  I'm particularly interested in building practical, reliable solutions through collaboration, experimentation and continuous learning.
 </p>
 
 **Achievements**
@@ -30,9 +28,9 @@
 
 | Hackathon | Project | Description |
 | :--- | :--- | :--- |
+| Hackathon Mexico — SpaceX & Mexico City Government | [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | WhatsApp payments with CoDi and real-time payment confirmation. |
 | Puebla Government Hackathon | [**AgroClimb**](https://github.com/DiegoEustaquio12/AGRO-CLIMB-Sistema-Gestion-Agricola) | Agricultural management system. |
 | Talavera Valley Hack — Tecnológico de Monterrey | [**Knectan**](https://github.com/DiegoEustaquio12/Hackathon-TVHACK2026-PROJECT) | Platform connecting merchants and suppliers, with WhatsApp-based workflows. |
-| Hackathon Mexico — SpaceX & Mexico City Government | [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | WhatsApp payments with CoDi and real-time payment confirmation. |
 
 ---
 
