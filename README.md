@@ -9,9 +9,9 @@
 </p>
 
 **Achievements**
-- First Place at FEPRO 2026 — [PyVision](https://github.com/DiegoEustaquio12/PyVision-H-bitos-Posturales)
+- First Place at FEPRO 2026 — PyVision
 - Infomatrix 2027 Ibero-American Finalist
-- **Aspire Leaders Program 2026 Graduate (100/100)** — *Aspire Institute (program founded by Harvard Business School professors)*
+- **Aspire Leaders Program 2026 Graduate (100/100)** — *Aspire Institute*
 
 ---
 
@@ -27,19 +27,14 @@
 
 ---
 
-### Featured Projects
+### Projects and Hacks
 
-- [**Verde a Rojo**](https://verdearojo.online/) — Web project.
-
----
-
-### Hacks
-
-| Hackathon | Project | Description |
+| Project | Context | Description |
 | :--- | :--- | :--- |
-| Hackathon Mexico — SpaceX & Mexico City Government | [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | WhatsApp payments with CoDi and real-time payment confirmation. |
-| Puebla Government Hackathon | [**AgroClimb**](https://github.com/DiegoEustaquio12/AGRO-CLIMB-Sistema-Gestion-Agricola) | Agricultural management system. |
-| Talavera Valley Hack — Tecnológico de Monterrey | [**Knectan**](https://github.com/DiegoEustaquio12/Hackathon-TVHACK2026-PROJECT) | Platform connecting merchants and suppliers, with WhatsApp-based workflows. |
+| [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | Hackathon Mexico — SpaceX & Mexico City Government | WhatsApp payments with CoDi and real-time payment confirmation. |
+| [**AgroClimb**](https://github.com/DiegoEustaquio12/AGRO-CLIMB-Sistema-Gestion-Agricola) | Puebla Government Hackathon | Agricultural management system. |
+| [**Knectan**](https://github.com/DiegoEustaquio12/Hackathon-TVHACK2026-PROJECT) | Talavera Valley Hack — Tecnológico de Monterrey | Platform connecting merchants and suppliers, with WhatsApp-based workflows. |
+| [**De Verde a Rojo**](https://deverdearojo.online/) | Web development | Official website for an independent film shot in Xicotepec de Juárez, Puebla. Features an interactive trailer and gallery, cast and production pages, and donation information. Built with React, TypeScript, Vite and GSAP. |
 
 ---
 
