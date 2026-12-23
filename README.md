@@ -34,7 +34,7 @@
 | [**AlInstante**](https://github.com/jorgesm03047-code/AlInstante) | Hackathon Mexico — SpaceX & Mexico City Government | WhatsApp payments with CoDi and real-time payment confirmation. |
 | [**AgroClimb**](https://github.com/DiegoEustaquio12/AGRO-CLIMB-Sistema-Gestion-Agricola) | Puebla Government Hackathon | Agricultural management system. |
 | [**Knectan**](https://github.com/DiegoEustaquio12/Hackathon-TVHACK2026-PROJECT) | Talavera Valley Hack — Tecnológico de Monterrey | Platform connecting merchants and suppliers, with WhatsApp-based workflows. |
-| [**De Verde a Rojo**](https://deverdearojo.online/) | Web development | Official website for an independent film shot in Xicotepec de Juárez, Puebla. Features an interactive trailer and gallery, cast and production pages, and donation information. Built with React, TypeScript, Vite and GSAP. |
+| [**De Verde a Rojo**](https://deverdearojo.online/) | Web development | Official website for an independent film shot. Features an interactive trailer and gallery, cast and production pages, and donation information. Built with React, TypeScript, Vite. |
 
 ---
 
