@@ -10,21 +10,15 @@
 
 ---
 
-```ts
-const jorge = {
-  location: "Puebla, Mexico",
-  education: "B.S. in Computer Science Engineering @ BUAP",
-  founder: "TECSM",
-  highlights: [
-    "1st Place @ FEPRO 2026 (PyVision)",
-    "Infomatrix 2027 Ibero-American Finalist",
-  ],
-  currentlyBuilding: [
-    "PyVision — ergonomic posture & Pomodoro desktop app",
-    "Custom web & software solutions at TECSM",
-  ],
-};
-```
+### About Me
+
+I'm a Computer Science Engineering student at BUAP and the founder of **TECSM**, based in Puebla, Mexico. I build software that addresses real-world problems, with a focus on web development, desktop applications and computer vision.
+
+My work combines software engineering, practical experimentation and user-centered design. I'm currently developing **PyVision**, an ergonomic posture monitoring and productivity application, alongside custom software solutions at TECSM.
+
+**Achievements**
+- First Place at FEPRO 2026 — PyVision
+- Infomatrix 2027 Ibero-American Finalist
 
 ---
 
@@ -50,4 +44,14 @@ const jorge = {
 
 ---
 
-Open to collaborating on web, desktop, and computer vision projects. Feel free to reach out.
+### Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/output/github-snake.svg" />
+  <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/jorgesm03047-code/jorgesm03047-code/output/github-snake.svg" />
+</picture>
+
+---
+
+Open to collaboration on meaningful software projects, computer vision and innovative web applications. [Let's connect.](mailto:sm202533214@alm.buap.mx)
